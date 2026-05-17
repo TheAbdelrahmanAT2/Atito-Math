@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Final Revision 2 Mathematics course access page for secondary and prep students with Mr. Ahmed Atito."
+    />
+    <meta
+      name="keywords"
+      content="Mathematics final revision, Mr. Ahmed Atito, secondary mathematics, prep mathematics, exam revision"
+    />
+    <meta name="author" content="Mr. Ahmed Atito" />
+    <title>Final Revision 2 Mathematics | Mr. Ahmed Atito</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#access">Skip to revision access</a>
+
+    <div class="page-shell">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Final Revision home">
+          <span class="brand-mark">&sum;</span>
+          <span>
+            <strong>Atito Math</strong>
+            <small>Final Revision</small>
+          </span>
+        </a>
+        <div class="nav-links" aria-label="Page sections">
+          <a href="#access">Start</a>
+          <a href="#features">Features</a>
+          <a href="#video">Video</a>
+        </div>
+      </nav>
+
+      <header class="hero section reveal" id="top">
+        <div class="math-field" aria-hidden="true">
+          <span class="symbol s1">x&sup2; + y&sup2;</span>
+          <span class="symbol s2">&pi;</span>
+          <span class="symbol s3">&radic;a</span>
+          <span class="symbol s4">&ang;ABC</span>
+          <span class="symbol s5">f(x)</span>
+          <span class="symbol s6">&Delta;</span>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Secondary &amp; Prep Students</p>
+          <h1>Final Revision 2 Mathematics</h1>
+          <p class="subtitle">Prepare for your exam with Mr. Ahmed Atito</p>
+          <p class="motivation">
+            Focus your final hours on clear explanation, smart exam techniques, and the
+            confidence to solve every question step by step.
+          </p>
+        </div>
+      </header>
+
+      <main>
+        <section class="access-zone section reveal" id="access" aria-labelledby="access-title">
+          <div class="glass-card access-card">
+            <div class="card-heading">
+              <p class="eyebrow">Student Access</p>
+              <h2 id="access-title">Enter your name to begin</h2>
+              <p>Unlock the revision video and start your focused exam preparation.</p>
+            </div>
+
+            <form class="student-form" id="studentForm" novalidate>
+              <label for="studentName">Enter Your Name</label>
+              <div class="input-wrap">
+                <input
+                  id="studentName"
+                  name="studentName"
+                  type="text"
+                  placeholder="Example: Omar Ahmed"
+                  autocomplete="name"
+                  aria-describedby="errorMessage"
+                  aria-invalid="false"
+                  required
+                />
+              </div>
+              <p class="error-message" id="errorMessage" aria-live="polite">
+                Please enter your name first.
+              </p>
+              <button class="start-button" id="startButton" type="submit">
+                <span class="button-text">Start Revision</span>
+                <span class="button-loader" aria-hidden="true"></span>
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <section
+          class="video-section section"
+          id="video"
+          aria-labelledby="video-title"
+          hidden
+        >
+          <div class="video-intro reveal">
+            <p class="eyebrow">Revision Room</p>
+            <h2 id="video-title">Welcome, Student</h2>
+            <p>
+              Your final revision is ready. Keep your notebook close and pause whenever
+              you need to solve along.
+            </p>
+          </div>
+
+          <div class="video-frame reveal" aria-label="Final revision Vimeo video">
+            <iframe
+              title="Final Revision 2 Mathematics by Mr. Ahmed Atito"
+              src="https://player.vimeo.com/video/1192950885?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+              allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+
+        <section class="features section reveal" id="features" aria-labelledby="features-title">
+          <div class="section-heading">
+            <p class="eyebrow">Course Focus</p>
+            <h2 id="features-title">Everything you need for exam day</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">&Sigma;</span>
+              <h3>Full Final Revision</h3>
+              <p>Review the most important ideas in a structured, exam-ready sequence.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">&#10003;</span>
+              <h3>Important Exam Tricks</h3>
+              <p>Learn smart shortcuts and common traps before they appear on the paper.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">&infin;</span>
+              <h3>Simplified Explanation</h3>
+              <p>Clear steps make difficult rules easier to understand, remember, and use.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">?</span>
+              <h3>Practice Questions</h3>
+              <p>Train with targeted problems that build speed, accuracy, and confidence.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Designed for students of Mr. Ahmed Atito</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
