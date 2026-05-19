@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Final Revision 2 Mathematics course access page for secondary and prep students with Mr. Ahmed Atito."
+      content="Mr. Ahmed Atito Mathematics website with limited-time free prep revision lectures."
     />
     <meta
       name="keywords"
       content="Mathematics final revision, Mr. Ahmed Atito, secondary mathematics, prep mathematics, exam revision"
     />
     <meta name="author" content="Mr. Ahmed Atito" />
-    <title>Final Revision 2 Mathematics | Mr. Ahmed Atito</title>
+    <title>Mr. Ahmed Atito Mathematics | Free Revision Lectures</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -22,21 +22,21 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#access">Skip to revision access</a>
+    <a class="skip-link" href="#lectures">Skip to free lectures</a>
 
     <div class="page-shell">
       <nav class="site-nav" aria-label="Primary navigation">
-        <a class="brand" href="#top" aria-label="Final Revision home">
+        <a class="brand" href="#top" aria-label="Mr. Ahmed Atito Website home">
           <span class="brand-mark">&sum;</span>
           <span>
-            <strong>Atito Math</strong>
-            <small>Final Revision</small>
+            <strong>Mr. Ahmed Atito</strong>
+            <small>Mathematics Website</small>
           </span>
         </a>
         <div class="nav-links" aria-label="Page sections">
-          <a href="#access">Start</a>
+          <a href="#top">Home</a>
+          <a href="#lectures">Lectures</a>
           <a href="#features">Features</a>
-          <a href="#video">Video</a>
         </div>
       </nav>
 
@@ -51,73 +51,57 @@
         </div>
 
         <div class="hero-content">
-          <p class="eyebrow">Secondary &amp; Prep Students</p>
-          <h1>Final Revision 2 Mathematics</h1>
-          <p class="subtitle">Prepare for your exam with Mr. Ahmed Atito</p>
+          <p class="eyebrow">Free Mathematics Revision</p>
+          <h1>Mr. Ahmed Atito Mathematics</h1>
+          <p class="subtitle">A focused exam revision website for prep students</p>
           <p class="motivation">
-            Focus your final hours on clear explanation, smart exam techniques, and the
-            confidence to solve every question step by step.
+            Study mathematics with clear explanations, smart exam techniques, and
+            limited-time free revision lectures for first prep and second prep students.
           </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#lectures">Browse Free Lectures</a>
+            <a class="secondary-link" href="#features">Why This Course</a>
+          </div>
         </div>
       </header>
 
       <main>
-        <section class="access-zone section reveal" id="access" aria-labelledby="access-title">
-          <div class="glass-card access-card">
-            <div class="card-heading">
-              <p class="eyebrow">Student Access</p>
-              <h2 id="access-title">Enter your name to begin</h2>
-              <p>Unlock the revision video and start your focused exam preparation.</p>
-            </div>
-
-            <form class="student-form" id="studentForm" novalidate>
-              <label for="studentName">Enter Your Name</label>
-              <div class="input-wrap">
-                <input
-                  id="studentName"
-                  name="studentName"
-                  type="text"
-                  placeholder="Example: Omar Ahmed"
-                  autocomplete="name"
-                  aria-describedby="errorMessage"
-                  aria-invalid="false"
-                  required
-                />
-              </div>
-              <p class="error-message" id="errorMessage" aria-live="polite">
-                Please enter your name first.
-              </p>
-              <button class="start-button" id="startButton" type="submit">
-                <span class="button-text">Start Revision</span>
-                <span class="button-loader" aria-hidden="true"></span>
-              </button>
-            </form>
-          </div>
-        </section>
-
-        <section
-          class="video-section section"
-          id="video"
-          aria-labelledby="video-title"
-          hidden
-        >
-          <div class="video-intro reveal">
-            <p class="eyebrow">Revision Room</p>
-            <h2 id="video-title">Welcome, Student</h2>
+        <section class="lectures section reveal" id="lectures" aria-labelledby="lectures-title">
+          <div class="section-heading">
+            <p class="eyebrow">Free Lectures</p>
+            <h2 id="lectures-title">Choose your prep revision</h2>
             <p>
-              Your final revision is ready. Keep your notebook close and pause whenever
-              you need to solve along.
+              Each lecture is free for a limited time. Choose your grade to open a
+              dedicated lecture page with the full revision video.
             </p>
           </div>
 
-          <div class="video-frame reveal" aria-label="Final revision Vimeo video">
-            <iframe
-              title="Final Revision 2 Mathematics by Mr. Ahmed Atito"
-              src="https://player.vimeo.com/video/1192950885?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
-              allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+          <div class="lecture-grid">
+            <article class="glass-card lecture-card lecture-link-card">
+              <div class="lecture-copy">
+                <span class="free-badge">Free for limited time</span>
+                <h3>First Prep Revision</h3>
+                <p>Final mathematics revision for first prep students with Mr. Ahmed Atito.</p>
+              </div>
+              <div class="lecture-preview" aria-hidden="true">
+                <span>x&sup2; + y&sup2;</span>
+                <strong>First Prep</strong>
+              </div>
+              <a class="lecture-button" href="first-prep.html">Open Lecture</a>
+            </article>
+
+            <article class="glass-card lecture-card lecture-link-card">
+              <div class="lecture-copy">
+                <span class="free-badge">Free for limited time</span>
+                <h3>Second Prep Revision</h3>
+                <p>Final mathematics revision for second prep students with Mr. Ahmed Atito.</p>
+              </div>
+              <div class="lecture-preview" aria-hidden="true">
+                <span>&radic;a + &pi;</span>
+                <strong>Second Prep</strong>
+              </div>
+              <a class="lecture-button" href="second-prep.html">Open Lecture</a>
+            </article>
           </div>
         </section>
 
@@ -130,8 +114,8 @@
           <div class="feature-grid">
             <article class="feature-card">
               <span class="feature-icon" aria-hidden="true">&Sigma;</span>
-              <h3>Full Final Revision</h3>
-              <p>Review the most important ideas in a structured, exam-ready sequence.</p>
+              <h3>Free Access</h3>
+              <p>Watch the available revision lectures without a login or payment barrier.</p>
             </article>
             <article class="feature-card">
               <span class="feature-icon" aria-hidden="true">&#10003;</span>
